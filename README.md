@@ -28,7 +28,7 @@ Learning to build things from the ground up using HTML, CSS, JS & Python, unders
 
 ## 📫 Get in touch
 
-- Email: 240739191@mycput.ac.za
+- Email: mziimbamamza408@gmail.com
 - LinkedIn: www.linkedin.com/in/prinance-mathabela-95b136238
 
 ---
