@@ -1,6 +1,6 @@
 # Hi, I'm Prinance 👋
 
-I'm a 2nd Computer Science student at **Cape Peninsula University of Technology**, based in Cape Town, South Africa.
+I'm a 2nd year Computer Engineering student at **Cape Peninsula University of Technology**, based in Cape Town, South Africa.
 
 I'm passionate about building software that solves real problems, from client websites to (soon!) more technical projects as I grow my skills. I'm currently looking for **bursary and graduate opportunities** in software development.
 
